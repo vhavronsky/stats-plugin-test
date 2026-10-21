@@ -13,3 +13,5 @@ Minimal project for validating Project Stats in Reunite builds.
   - `index.md`
   - `docs/extra.md`
   - `data/sample.json`
+
+This project is a test fixture. It has no production use.
